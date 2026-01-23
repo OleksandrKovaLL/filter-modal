@@ -3,7 +3,7 @@
 	"private": true,
 	"version": "0.0.0",
 	"type": "module",
-	"homepage": "https://OleksandrKovaLL.github.io/filter-modal",
+	"homepage": "https://OleksandrKovaLL.github.io/filter-modal/",
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc && vite build",
