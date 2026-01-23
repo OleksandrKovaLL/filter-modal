@@ -24,7 +24,7 @@ interface FilterDataResponse {
 }
 
 const fetchFilterData = async (): Promise<FilterItem[]> => {
-	const response = await fetch('/src/shared/temp/filterData.json')
+	const response = await fetch('/public/filterData.json')
 	if (!response.ok) {
 		throw new Error('Failed to fetch filter data')
 	}
