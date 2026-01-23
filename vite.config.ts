@@ -8,6 +8,7 @@ import tsconfigPaths from 'vite-tsconfig-paths'
 
 export default defineConfig(() => ({
 	root: '.',
+	base: '/filter-modal',
 
 	server: {
 		port: 3000,
