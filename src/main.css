@@ -1,2 +1,17 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
+
+
+:root {
+    --main-text-color: #31393C;
+
+    --btn-primary-bg: #FF5F00;
+    --btn-primary-text: #ffffff;
+
+    --btn-link-text: #078691;
+
+    --btn-outline-text: #474747;
+
+    --btn-danger-bg: #dc2626;
+    --btn-danger-text: #ffffff;
+}

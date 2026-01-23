@@ -1,1 +1,40 @@
-{}
+{
+	"pageTitle": "WinWinTravel frontend",
+	"title": "Filter",
+	"apply": "Apply",
+	"cancel": "Use old filters",
+	"openFilter": "Open Filter",
+	"clearAll": "Clear all parameters",
+	"selectedFilters": "Selected Filters",
+	"confirmTitle": "Do you want to apply new filter?",
+	"confirm": "Apply new filters",
+	"categories": {
+		"MEAL_OPTIONS": "Meal options",
+		"RULES_POLICIES_PAYMENT": "Rules, Policies, and Payment",
+		"FACILITIES": "Facilities",
+		"BED_TYPE": "Bed type",
+		"HEALTH_ENTERTAINMENT_SPORTS": "Health, Entertainment, and Sports"
+	},
+	"options": {
+		"breakfast": "Breakfast",
+		"lunch": "Lunch",
+		"dinner": "Dinner",
+		"all-inclusive": "All Inclusive",
+		"free-cancellation": "Free Cancellation",
+		"pets-allowed": "Pets Allowed",
+		"non-smoking-room": "Non-Smoking Room",
+		"private-bathroom": "Private Bathroom",
+		"air-conditioning": "Air Conditioning",
+		"heating": "Heating",
+		"coffee-tea-maker": "Coffee/Tea Maker",
+		"shuttle-service": "Shuttle Service",
+		"wi-fi": "Wi-Fi",
+		"parking": "Parking",
+		"pool": "Pool",
+		"twin-beds": "Twin Beds",
+		"double-bed": "Double Bed",
+		"gym": "Gym",
+		"spa": "Spa",
+		"sauna": "Sauna"
+	}
+}
