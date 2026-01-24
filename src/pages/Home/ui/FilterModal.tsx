@@ -104,13 +104,13 @@ export const FilterModal = ({
 			active={active}
 			setActive={setActive}
 		>
-			<div className="flex flex-col h-full max-h-[90vh] w-[1280px] items-center gap-6 px-6">
+			<div className="flex flex-col h-full max-h-[90vh] xl:w-[1280px] w-screen items-center gap-6 px-6">
 				{/* Header - fixed at top */}
 				<div className="flex-shrink-0 w-full flex justify-between items-center">
 					<div></div>
 					<Title
 						as="h2"
-						className="text-4xl text-center"
+						className="text-2xl lg:text-4xl text-center"
 					>
 						{t('title')}
 					</Title>
@@ -120,7 +120,7 @@ export const FilterModal = ({
 					/>
 				</div>
 				{/* Scrollable content area */}
-				<div className="flex-1 w-full min-w-0 overflow-y-auto">
+				<div className="flex-1 md:w-full min-w-0 overflow-y-auto">
 					<hr className="border-[#B4B4B4] border mb-9" />
 					{isLoading ? (
 						<div className="text-center">Loading...</div>
@@ -133,7 +133,7 @@ export const FilterModal = ({
 								>
 									<Title
 										as="h3"
-										className="text-lg font-semibold"
+										className="text-lg md:text-2xl font-semibold"
 									>
 										{t(`filter.categories.${filterItem.id}`, filterItem.name)}
 									</Title>
@@ -160,12 +160,12 @@ export const FilterModal = ({
 					)}
 				</div>
 
-				<div className="flex flex-shrink-0 gap-3 px-8 pb-10 w-full items-center justify-between">
+				<div className="flex flex-shrink-0 flex-col md:flex-row gap-8 lg:gap-10 px-8 pb-5 md:w-full items-center justify-between">
 					<div></div>
 					<Button
 						variant="primary"
 						onClick={handleApply}
-						className="rounded-2xl px-[70px] py-[20px] text-[var(--btn-primary-text)] text-base"
+						className="px-[60px] py-[15px] rounded-2xl text-base xl:px-[70px] xl:py-[20px] text-[var(--btn-primary-text)]"
 					>
 						{t('apply')}
 					</Button>

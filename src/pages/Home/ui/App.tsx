@@ -36,12 +36,14 @@ export const App = () => {
 
 	return (
 		<section className="w-full min-h-dvh flex flex-col items-center justify-center gap-8 p-8">
-			<h1 className="text-6xl text-gray-600 mb-12">{t('pageTitle')}</h1>
+			<h1 className="text-2xl mb-5 lg:text-6xl xl:md-12 text-gray-600">
+				{t('pageTitle')}
+			</h1>
 
 			<div className="flex gap-4">
 				<Button
 					onClick={() => setFilterModalActive(true)}
-					className="rounded-2xl px-[70px] py-[20px] text-[var(--btn-primary-text)] text-base"
+					className="text-base rounded-2xl px-[40px] py-[15px] lg:px-[70px] lg:py-[20px] text-[var(--btn-primary-text)]"
 					variant="primary"
 				>
 					{t('openFilter')}
@@ -49,7 +51,9 @@ export const App = () => {
 			</div>
 
 			<div className="w-full max-w-4xl">
-				<h2 className="text-2xl font-semibold mb-4">{t('selectedFilters')}:</h2>
+				<h2 className="text-base lg:text-2xl font-semibold mb-4">
+					{t('selectedFilters')}:
+				</h2>
 				<pre className="bg-gray-100 p-4 rounded-lg overflow-auto max-h-96">
 					{JSON.stringify(selectedFilters, null, 2)}
 				</pre>

@@ -31,7 +31,7 @@ export const Checkbox = React.memo(
 						)}
 						{...props}
 					/>
-					<span className="text-sm">{label}</span>
+					<span className="text-sm md:text-xl">{label}</span>
 				</label>
 			)
 		}
